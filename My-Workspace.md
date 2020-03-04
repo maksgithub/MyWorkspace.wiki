@@ -7,4 +7,4 @@
 
 ### Git
 * [gitextensions](https://github.com/gitextensions/gitextensions/releases)
-[Visual Studio Git Ext](https://marketplace.visualstudio.com/items?itemName=HenkWesthuis.GitExtensions)
+* [Visual Studio Git Ext](https://marketplace.visualstudio.com/items?itemName=HenkWesthuis.GitExtensions)
