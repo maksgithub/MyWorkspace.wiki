@@ -9,3 +9,6 @@
 * [gitextensions](https://github.com/gitextensions/gitextensions/releases)
 * [Visual Studio Git Ext](https://marketplace.visualstudio.com/items?itemName=HenkWesthuis.GitExtensions)
 * [git](https://git-scm.com/download/win)
+
+### Avalonia
+https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.AvaloniaforVisualStudio
